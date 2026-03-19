@@ -1,1 +1,13 @@
 /* Add CSS Styling */
+
+.odd-numbers{
+    color: black;
+    font: 14px "Verdana", DejaVu Sans, sans-serif;
+    background-color:  #efa1a2;
+}
+
+.adjust-font-size{ font-size: 24px}
+
+#two{ color: blue; font-size: 36px}
+
+#fourth { background-color: lightgreen; font-size: 24px; font-weight: bold}
