@@ -1,1 +1,9 @@
 /* Add CSS Styling */
+
+.click-me, .click-me-not{ font: 28px "helvetica", "Times New Roman", "sans-serif"; }
+
+
+.click-me { background-color: #000000; color: white; }
+
+
+.click-me-not { background-color: #f4f606; color: black; }
